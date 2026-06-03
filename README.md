@@ -1,4 +1,4 @@
-# vpn.saikali.fr
+# vpn.saikali.fr [![CD](https://github.com/rsaikali/vpn.saikali.fr/actions/workflows/cd.yml/badge.svg)](https://github.com/rsaikali/vpn.saikali.fr/actions/workflows/cd.yml)
 
 WireGuard VPN on the homelab Pi. UDP :51820, direct entry (bypasses Nginx Proxy Manager).
 
