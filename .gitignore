@@ -1,0 +1,5 @@
+# WireGuard private keys and peer configs — NEVER commit
+config/
+
+# Local env
+.env

@@ -1,0 +1,16 @@
+name: CD
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  deploy:
+    name: Deploy to Raspberry Pi
+    runs-on: [self-hosted, linux, arm64]
+    environment:
+      name: production
+      url: https://vpn.saikali.fr
+    steps:
+      - name: Deploy
+        run: cd ~/vpn.saikali.fr && make deploy
